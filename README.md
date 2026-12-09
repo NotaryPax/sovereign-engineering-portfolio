@@ -1,7 +1,7 @@
 # Sovereign Engineering & Systems Architecture Portfolio
 **Jeremiah Spencer**  
 *Infrastructure, Networking, Python Automation, & Distributed Systems Engineering*  
-Houston, TX | 346-863-2845 | jeremiah.spencer@hotmail.com  
+Houston, TX |  | jeremiah.spencer@hotmail.com  
 [LinkedIn Profile](https://linkedin.com/in/jeremiah-spencer) | [GitHub Portfolio](https://github.com/NotaryPax)
 
 ---
